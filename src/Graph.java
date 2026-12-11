@@ -10,6 +10,6 @@ public class Graph {
         HashMap<Integer, ArrayList<Integer>> hashMap = new HashMap<>();
         ArrayList<ArrayList<Integer>> adjencencyList= new ArrayList<>();
         
-
+        System.out.println("Enter number of nodes: ");
     }
 }

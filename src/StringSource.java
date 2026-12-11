@@ -1,8 +1,24 @@
+import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 
 public class StringSource {
+
+    static String reverseString(String str) {
+        int start = 0;
+        int end = str.length() -1;
+        char[] newC = str.toCharArray();
+        while(start < end) {
+            char c = newC[start];
+            newC[start] = newC[end];
+            newC[end] = c;
+            start++;
+            end--;
+        }
+        return String.valueOf(newC);
+    }
+
     private static String removeDuplicate(String str){
         LinkedHashSet<Character> hashSet = new LinkedHashSet<>();
         for(char c: str.toCharArray()){

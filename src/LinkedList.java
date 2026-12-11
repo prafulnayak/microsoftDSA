@@ -70,6 +70,36 @@ public class LinkedList {
         }
     }
 
+    private static Node reverseList(Node head){ // 1-3-4-5-6
+        Node prev = null;
+        Node curr = head;
+        Node next = head.next;
+        while (next != null) {
+            curr.next = prev;
+            prev = curr;
+            curr = next;
+            next = next.next;
+        }
+        head = prev;
+        return head;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     private static Node reverseLinkedList(Node node) {
         Node prev = null;
         Node curr = node;
